@@ -10,4 +10,5 @@ Web donde hablare sobre mi y mis experiencias.
 ![](https://github.com/CarlosCapriel/Carlosjsp/blob/main/first_screen.png)
 
 #### Instantánea del error 401.
-![Captura 401](screen401.png)
+Este error aparece cada que en el proyecto intentamos acceder a un archivo a través de su nombre en la URL del navegador
+![](https://github.com/CarlosCapriel/Carlosjsp/blob/main/screen401.png)
